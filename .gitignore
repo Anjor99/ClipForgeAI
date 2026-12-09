@@ -91,12 +91,13 @@ data/temp/
 *.aac
 *.flac
 
-# Generated images
-*.png
-*.jpg
-*.jpeg
-*.webp
-*.gif
+# Generated images and media
+# Ignore generated assets only inside the data directory
+data/**/*.png
+data/**/*.jpg
+data/**/*.jpeg
+data/**/*.webp
+data/**/*.gif
 
 # ==========================================
 # Databases and runtime state
