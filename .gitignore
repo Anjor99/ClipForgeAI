@@ -1,0 +1,132 @@
+
+# ==========================================
+# Python
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# ==========================================
+# Environment variables and secrets
+# ==========================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+
+# ==========================================
+# Frontend / Node
+# ==========================================
+node_modules/
+dist/
+build/
+.vite/
+.turbo/
+.npm/
+.eslintcache
+*.tsbuildinfo
+
+# ==========================================
+# IDEs and editors
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# Logs and temporary files
+# ==========================================
+*.log
+logs/
+tmp/
+temp/
+.cache/
+
+# ==========================================
+# ClipForge AI generated data
+# ==========================================
+data/projects/
+data/assets/
+data/renders/
+data/temp/
+
+# Generated media
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.mp3
+*.wav
+*.aac
+*.flac
+
+# Generated images
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+
+# ==========================================
+# Databases and runtime state
+# ==========================================
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.sqlite-wal
+*.sqlite-shm/
+
+# ==========================================
+# AI / ML model files and caches
+# ==========================================
+models/
+checkpoints/
+*.safetensors
+*.onnx
+*.pt
+*.pth
+*.bin
+*.gguf
+huggingface/
+.cache/huggingface/
+.cache/torch/
+.cache/ollama/
+
+# ==========================================
+# OS-specific
+# ==========================================
+.DS_Store
+Thumbs.db
+Desktop.ini
