@@ -6,11 +6,11 @@ from logging.handlers import RotatingFileHandler
 from pathlib import Path
 from typing import Any
 
-from clipforge.core.config import get_settings
+from clipforge.core.config import get_settings, DATA_DIR
 
 
 # Project-level logs directory
-LOG_DIR = Path(__file__).resolve().parents[4] / "data" / "logs"
+LOG_DIR = DATA_DIR / "logs"
 
 
 class JSONFormatter(logging.Formatter):

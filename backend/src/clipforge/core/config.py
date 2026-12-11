@@ -1,8 +1,14 @@
 
 from functools import lru_cache
+from pathlib import Path
 
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
+# Project root: 
+PROJECT_ROOT = Path(__file__).resolve().parents[4]
+
+# Persistent application data directory
+DATA_DIR = PROJECT_ROOT / "data"
 
 class Settings(BaseSettings):
     """Application configuration loaded from environment variables."""
@@ -12,8 +18,11 @@ class Settings(BaseSettings):
     environment: str = "development"
     debug: bool = True
     log_level: str = "INFO"
+    
 
-    database_url: str = "sqlite+aiosqlite:///./data/clipforge.db"
+    database_url: str = (
+        f"sqlite+aiosqlite:///{(DATA_DIR / 'clipforge.db').as_posix()}"
+    )
 
     model_config = SettingsConfigDict(
         env_file=".env",
