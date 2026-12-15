@@ -112,7 +112,7 @@ data/**/*.gif
 # ==========================================
 # AI / ML model files and caches
 # ==========================================
-models/
+/models/
 checkpoints/
 *.safetensors
 *.onnx
