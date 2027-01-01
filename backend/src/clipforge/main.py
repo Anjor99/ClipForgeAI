@@ -5,6 +5,8 @@ from fastapi import FastAPI
 from clipforge.core.logging import setup_logging, get_logger
 from clipforge.infrastructure.database.session import engine
 
+from clipforge.api.v1.router import api_router
+
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
@@ -32,6 +34,8 @@ app = FastAPI(
     version="0.1.0",
     lifespan=lifespan,
 )
+
+app.include_router(api_router)
 
 
 @app.get("/")
